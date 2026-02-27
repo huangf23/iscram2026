@@ -1,0 +1,12 @@
+[project]
+name = "earth2studio-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "earth2studio[aifs,fuxi,graphcast]",
+]
+
+[tool.uv.sources]
+earth2studio = { git = "https://github.com/NVIDIA/earth2studio.git", rev = "0.12.1" }
